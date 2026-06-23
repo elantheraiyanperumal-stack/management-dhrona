@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Management Dhrona - India's Premier MBA Faculty Career Network</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <div class="logo-icon">🎓</div>
+                    <div class="logo-text">
+                        <h1>Management<br>Dhrona</h1>
+                        <p>MBA FACULTY CAREER PORTAL</p>
+                    </div>
+                </div>
+                <div class="nav-links">
+                    <a href="#about">About</a>
+                    <a href="#institutions">Institutions</a>
+                    <a href="#features">Features</a>
+                </div>
+                <button class="post-job-btn">+ Post a Job</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="hero-subtitle">INDIA'S PREMIER MBA FACULTY CAREER NETWORK</p>
+                <h2 class="hero-title">Find Your <span class="highlight">Teaching Calling</span> at Top Business Schools</h2>
+                <p class="hero-description">Curated faculty positions across India — state-wise, specialization-wise, your way.</p>
+                
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <div class="search-box">
+                        <div class="search-field">
+                            <label>SEARCH</label>
+                            <input type="text" placeholder="Role, college, subject">
+                        </div>
+                        <div class="search-field">
+                            <label>STATE</label>
+                            <select>
+                                <option>All States</option>
+                                <option>Andhra Pradesh</option>
+                                <option>Arunachal Pradesh</option>
+                                <option>Assam</option>
+                                <option>Bihar</option>
+                                <option>Chhattisgarh</option>
+                                <option>Delhi</option>
+                                <option>Goa</option>
+                                <option>Gujarat</option>
+                                <option>Haryana</option>
+                                <option>Himachal Pradesh</option>
+                                <option>Jharkhand</option>
+                                <option>Karnataka</option>
+                                <option>Kerala</option>
+                                <option>Madhya Pradesh</option>
+                                <option>Maharashtra</option>
+                                <option>Manipur</option>
+                                <option>Meghalaya</option>
+                                <option>Mizoram</option>
+                                <option>Nagaland</option>
+                                <option>Odisha</option>
+                                <option>Punjab</option>
+                                <option>Rajasthan</option>
+                                <option>Sikkim</option>
+                                <option>Tamil Nadu</option>
+                                <option>Telangana</option>
+                                <option>Tripura</option>
+                                <option>Uttar Pradesh</option>
+                                <option>Uttarakhand</option>
+                                <option>West Bengal</option>
+                            </select>
+                        </div>
+                        <div class="search-field">
+                            <label>SPECIALIZATION</label>
+                            <select>
+                                <option>All Specializations</option>
+                                <option>Finance</option>
+                                <option>Marketing</option>
+                                <option>HR</option>
+                                <option>Operations</option>
+                                <option>Strategy</option>
+                                <option>Entrepreneurship</option>
+                                <option>International Business</option>
+                                <option>Analytics</option>
+                            </select>
+                        </div>
+                        <button class="search-btn">Search Jobs</button>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-icon">📋</span>
+                        <span class="stat-text"><strong>16</strong> Open Positions</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-icon">🏛️</span>
+                        <span class="stat-text"><strong>14</strong> Institutions Hiring</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-icon">🗺️</span>
+                        <span class="stat-text"><strong>10</strong> States</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-icon">⏰</span>
+                        <span class="stat-text">Updated <strong>Today</strong></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- State Tabs -->
+    <section class="state-tabs">
+        <div class="container">
+            <div class="tabs-wrapper">
+                <button class="tab active">All States <span class="count">16</span></button>
+                <button class="tab">Tamil Nadu <span class="count">3</span></button>
+                <button class="tab">Maharashtra <span class="count">3</span></button>
+                <button class="tab">Karnataka <span class="count">2</span></button>
+                <button class="tab">Delhi <span class="count">2</span></button>
+                <button class="tab">Telangana <span class="count">2</span></button>
+                <button class="tab">Gujarat <span class="count">1</span></button>
+                <button class="tab">Rajasthan <span class="count">1</span></button>
+                <button class="tab">Punjab <span class="count">1</span></button>
+                <button class="tab">Haryana <span class="count">1</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Jobs -->
+    <section class="jobs-section">
+        <div class="container">
+            <h2>Featured Faculty Positions</h2>
+            <div class="jobs-grid" id="jobsGrid">
+                <!-- Jobs will be populated here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Features Section -->
+    <section class="ai-features">
+        <div class="container">
+            <h2>Powered by Manus AI</h2>
+            <p class="section-subtitle">Smart features to match your perfect role</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Job Matching</h3>
+                    <p>Intelligent algorithms match your profile with ideal positions based on specialization, experience, and preferences.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Salary Insights</h3>
+                    <p>Real-time market data showing salary ranges, benefits, and compensation trends across institutions.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📧</div>
+                    <h3>Smart Notifications</h3>
+                    <p>AI-powered email summaries of new positions matching your criteria, delivered daily.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🎥</div>
+                    <h3>Video Interviews</h3>
+                    <p>Integrated video interview platform for seamless remote interviews with hiring committees.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📄</div>
+                    <h3>Resume Parsing</h3>
+                    <p>Automatic resume analysis and profile optimization for better job matching.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📈</div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Track application status, interview progress, and career insights in one place.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2>How It Works</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Create Profile</h3>
+                    <p>Sign up and build your professional profile with your expertise and preferences.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Browse Positions</h3>
+                    <p>Explore curated faculty positions across India's top institutions.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Apply & Interview</h3>
+                    <p>Apply directly and participate in video interviews with hiring teams.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Get Placed</h3>
+                    <p>Secure your position at your dream institution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Management Dhrona</h4>
+                    <p>India's premier MBA faculty career network</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#browse">Browse Jobs</a></li>
+                        <li><a href="#post">Post a Job</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Email: elantheraiyanperumal@gmail.com</p>
+                    <p>Phone: +91-XXXX-XXXX-XX</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Management Dhrona. All rights reserved. Powered by Manus AI.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
